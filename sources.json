@@ -3,19 +3,6 @@
   "sources": [
     {
       "platform": "spin-spin",
-      "handle": "s0810s0527s",
-      "name": "ryu…n",
-      "homepage": "https://spin-spin.com/s0810s0527s",
-      "answersPage": "https://spin-spin.com/s0810s0527s?tab=1",
-      "publicBoxId": "670f465d9282166b0508c684",
-      "capturedAt": "2026-11-02",
-      "publicAnswerCount": 736,
-      "translatedAnswerCount": 736,
-      "archiveJson": "archives/s0810s0527s.json",
-      "archiveMarkdown": "archives/s0810s0527s.md"
-    },
-    {
-      "platform": "spin-spin",
       "handle": "JMT_GOOD",
       "name": "미돌",
       "homepage": "https://spin-spin.com/JMT_GOOD",
@@ -29,14 +16,27 @@
     },
     {
       "platform": "spin-spin",
+      "handle": "s0810s0527s",
+      "name": "ryu…n",
+      "homepage": "https://spin-spin.com/s0810s0527s",
+      "answersPage": "https://spin-spin.com/s0810s0527s?tab=1",
+      "publicBoxId": "670f465d9282166b0508c684",
+      "capturedAt": "2026-11-17",
+      "publicAnswerCount": 785,
+      "translatedAnswerCount": 785,
+      "archiveJson": "archives/s0810s0527s.json",
+      "archiveMarkdown": "archives/s0810s0527s.md"
+    },
+    {
+      "platform": "spin-spin",
       "handle": "biyo_yobi",
       "name": "뜨",
       "homepage": "https://spin-spin.com/biyo_yobi",
       "answersPage": "https://spin-spin.com/biyo_yobi?tab=1",
       "publicBoxId": "6a132787bad16a6d15acbef5",
-      "capturedAt": "2026-11-02",
-      "publicAnswerCount": 79,
-      "translatedAnswerCount": 79,
+      "capturedAt": "2026-11-17",
+      "publicAnswerCount": 81,
+      "translatedAnswerCount": 81,
       "archiveJson": "archives/biyo_yobi.json",
       "archiveMarkdown": "archives/biyo_yobi.md"
     },
@@ -47,9 +47,9 @@
       "homepage": "https://spin-spin.com/jaegyeolhabb",
       "answersPage": "https://spin-spin.com/jaegyeolhabb?tab=1",
       "publicBoxId": "6adf766ae75a306aa1d275e3",
-      "capturedAt": "2026-11-02",
-      "publicAnswerCount": 42,
-      "translatedAnswerCount": 42,
+      "capturedAt": "2026-11-17",
+      "publicAnswerCount": 93,
+      "translatedAnswerCount": 93,
       "archiveJson": "archives/jaegyeolhabb.json",
       "archiveMarkdown": "archives/jaegyeolhabb.md"
     },
@@ -60,9 +60,9 @@
       "homepage": "https://spin-spin.com/ssisgndngwgtbd",
       "answersPage": "https://spin-spin.com/ssisgndngwgtbd?tab=1",
       "publicBoxId": "686119df7a71864f6e584197",
-      "capturedAt": "2026-11-02",
-      "publicAnswerCount": 4779,
-      "translatedAnswerCount": 4779,
+      "capturedAt": "2026-11-17",
+      "publicAnswerCount": 4819,
+      "translatedAnswerCount": 4819,
       "archiveJson": "archives/ssisgndngwgtbd.json",
       "archiveMarkdown": "archives/ssisgndngwgtbd.md"
     }

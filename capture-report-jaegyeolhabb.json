@@ -1,15 +1,15 @@
 {
   "handle": "jaegyeolhabb",
-  "publicCount": 42,
-  "capturedRows": 42,
-  "capturedAnswered": 42,
+  "publicCount": 93,
+  "capturedRows": 93,
+  "capturedAnswered": 93,
   "omittedEmptyReplies": [],
   "redactedItems": [],
-  "uniqueAnswered": 42,
+  "uniqueAnswered": 93,
   "pages": [
     {
       "page": 0,
-      "count": 42,
+      "count": 93,
       "isLast": true,
       "next": 0
     },
@@ -21,8 +21,8 @@
     }
   ],
   "oldest": "2026.10.27 01:36",
-  "newest": "2026.11.01 01:19",
+  "newest": "2026.11.15 00:51",
   "nextPageEmpty": true,
-  "translationCount": 42,
+  "translationCount": 93,
   "missingTranslations": 0
 }
