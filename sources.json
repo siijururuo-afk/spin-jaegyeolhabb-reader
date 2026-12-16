@@ -75,8 +75,8 @@
       "publicBoxId": "689b70d8b4bd7bcec9028757",
       "capturedAt": "2026-12-16",
       "publicAnswerCount": 62,
-      "translatedAnswerCount": 0,
-      "translationStatus": "pending",
+      "translatedAnswerCount": 62,
+      "translationStatus": "translated",
       "archiveJson": "archives/zzchew.json",
       "archiveMarkdown": "archives/zzchew.md"
     }
