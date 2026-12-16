@@ -65,6 +65,20 @@
       "translatedAnswerCount": 4852,
       "archiveJson": "archives/ssisgndngwgtbd.json",
       "archiveMarkdown": "archives/ssisgndngwgtbd.md"
+    },
+    {
+      "platform": "spin-spin",
+      "handle": "zzchew",
+      "name": "츄",
+      "homepage": "https://spin-spin.com/zzchew",
+      "answersPage": "https://spin-spin.com/zzchew?tab=1",
+      "publicBoxId": "689b70d8b4bd7bcec9028757",
+      "capturedAt": "2026-12-16",
+      "publicAnswerCount": 62,
+      "translatedAnswerCount": 0,
+      "translationStatus": "pending",
+      "archiveJson": "archives/zzchew.json",
+      "archiveMarkdown": "archives/zzchew.md"
     }
   ]
 }

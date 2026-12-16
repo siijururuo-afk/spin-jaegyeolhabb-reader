@@ -1,0 +1,25 @@
+{
+  "handle": "zzchew",
+  "publicCount": 62,
+  "capturedAnswered": 62,
+  "uniqueAnswered": 62,
+  "pages": [
+    {
+      "page": 0,
+      "count": 62,
+      "isLast": true,
+      "next": 0
+    },
+    {
+      "page": 1,
+      "count": 0,
+      "isLast": true,
+      "next": 100
+    }
+  ],
+  "nextPageEmpty": true,
+  "translationStatus": "pending",
+  "translationCount": 0,
+  "oldest": "2025.08.14 02:42",
+  "newest": "2026.12.03 22:54"
+}
