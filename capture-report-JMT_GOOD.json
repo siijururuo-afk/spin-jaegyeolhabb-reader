@@ -1,8 +1,8 @@
 {
   "handle": "JMT_GOOD",
-  "publicCount": 2031,
-  "capturedRows": 2033,
-  "capturedAnswered": 2031,
+  "publicCount": 2073,
+  "capturedRows": 2075,
+  "capturedAnswered": 2073,
   "omittedEmptyReplies": [
     "6894a100652827eb7af22e01",
     "689476f2652827eb7ac9cfea"
@@ -13,7 +13,7 @@
       "reason": "minor_age"
     }
   ],
-  "uniqueAnswered": 2031,
+  "uniqueAnswered": 2073,
   "pages": [
     {
       "page": 0,
@@ -137,7 +137,7 @@
     },
     {
       "page": 20,
-      "count": 33,
+      "count": 75,
       "isLast": true,
       "next": 2000
     },
@@ -149,8 +149,8 @@
     }
   ],
   "oldest": "2024.10.20 22:19",
-  "newest": "2026.10.29 19:43",
+  "newest": "2026.12.14 01:50",
   "nextPageEmpty": true,
-  "translationCount": 2031,
+  "translationCount": 2073,
   "missingTranslations": 0
 }

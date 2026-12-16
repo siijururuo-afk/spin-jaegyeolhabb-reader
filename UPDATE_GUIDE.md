@@ -4,11 +4,11 @@
 
 | 账号 | 原站主页 | 当前已翻译公开回答 |
 | --- | --- | --- |
-| 🤤 · jaegyeolhabb | https://spin-spin.com/jaegyeolhabb | 93 |
-| ryu…n · s0810s0527s | https://spin-spin.com/s0810s0527s | 785 |
-| 미돌 · JMT_GOOD | https://spin-spin.com/JMT_GOOD | 2031 |
-| 뜨 · biyo_yobi | https://spin-spin.com/biyo_yobi | 81 |
-| 내삼 · ssisgndngwgtbd | https://spin-spin.com/ssisgndngwgtbd | 4819 |
+| 🤤 · jaegyeolhabb | https://spin-spin.com/jaegyeolhabb | 107 |
+| ryu…n · s0810s0527s | https://spin-spin.com/s0810s0527s | 796 |
+| 미돌 · JMT_GOOD | https://spin-spin.com/JMT_GOOD | 2073 |
+| 뜨 · biyo_yobi | https://spin-spin.com/biyo_yobi | 88 |
+| 내삼 · ssisgndngwgtbd | https://spin-spin.com/ssisgndngwgtbd | 4852 |
 
 ## 更新约定
 

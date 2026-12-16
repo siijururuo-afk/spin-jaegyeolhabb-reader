@@ -1,15 +1,15 @@
 {
   "handle": "biyo_yobi",
-  "publicCount": 81,
-  "capturedRows": 81,
-  "capturedAnswered": 81,
+  "publicCount": 88,
+  "capturedRows": 88,
+  "capturedAnswered": 88,
   "omittedEmptyReplies": [],
   "redactedItems": [],
-  "uniqueAnswered": 81,
+  "uniqueAnswered": 88,
   "pages": [
     {
       "page": 0,
-      "count": 81,
+      "count": 88,
       "isLast": true,
       "next": 0
     },
@@ -21,8 +21,8 @@
     }
   ],
   "oldest": "2026.05.27 04:03",
-  "newest": "2026.11.09 01:41",
+  "newest": "2026.12.12 23:31",
   "nextPageEmpty": true,
-  "translationCount": 81,
+  "translationCount": 88,
   "missingTranslations": 0
 }

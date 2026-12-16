@@ -1,11 +1,11 @@
 {
   "handle": "s0810s0527s",
-  "publicCount": 785,
-  "capturedRows": 785,
-  "capturedAnswered": 785,
+  "publicCount": 796,
+  "capturedRows": 796,
+  "capturedAnswered": 796,
   "omittedEmptyReplies": [],
   "redactedItems": [],
-  "uniqueAnswered": 785,
+  "uniqueAnswered": 796,
   "pages": [
     {
       "page": 0,
@@ -51,7 +51,7 @@
     },
     {
       "page": 7,
-      "count": 85,
+      "count": 96,
       "isLast": true,
       "next": 700
     },
@@ -63,8 +63,8 @@
     }
   ],
   "oldest": "2024.10.17 20:20",
-  "newest": "2026.11.17 12:20",
+  "newest": "2026.12.13 01:49",
   "nextPageEmpty": true,
-  "translationCount": 785,
+  "translationCount": 796,
   "missingTranslations": 0
 }
