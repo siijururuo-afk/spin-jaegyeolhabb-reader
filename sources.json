@@ -93,6 +93,20 @@
       "translationStatus": "translated",
       "archiveJson": "archives/shoong_.json",
       "archiveMarkdown": "archives/shoong_.md"
+    },
+    {
+      "platform": "spin-spin",
+      "handle": "Rorhswh",
+      "name": "곤조",
+      "homepage": "https://spin-spin.com/Rorhswh",
+      "answersPage": "https://spin-spin.com/Rorhswh?tab=1",
+      "publicBoxId": "6a26ce4fce4b58793b47369e",
+      "capturedAt": "2026-12-17",
+      "publicAnswerCount": 278,
+      "translatedAnswerCount": 278,
+      "translationStatus": "translated",
+      "archiveJson": "archives/Rorhswh.json",
+      "archiveMarkdown": "archives/Rorhswh.md"
     }
   ]
 }
