@@ -107,6 +107,34 @@
       "translationStatus": "translated",
       "archiveJson": "archives/Rorhswh.json",
       "archiveMarkdown": "archives/Rorhswh.md"
+    },
+    {
+      "platform": "spin-spin",
+      "handle": "justChilling_SS",
+      "name": "칠링",
+      "homepage": "https://spin-spin.com/justChilling_SS",
+      "answersPage": "https://spin-spin.com/justChilling_SS?tab=1",
+      "publicBoxId": "6547ffc1a0377877e92079f6",
+      "capturedAt": "2026-12-18",
+      "publicAnswerCount": 6,
+      "translatedAnswerCount": 6,
+      "translationStatus": "translated",
+      "archiveJson": "archives/justChilling_SS.json",
+      "archiveMarkdown": "archives/justChilling_SS.md"
+    },
+    {
+      "platform": "spin-spin",
+      "handle": "Yuuuuuuuu",
+      "name": "윷ㅊ",
+      "homepage": "https://spin-spin.com/Yuuuuuuuu",
+      "answersPage": "https://spin-spin.com/Yuuuuuuuu?tab=1",
+      "publicBoxId": "6a79f730173a123219bd9afd",
+      "capturedAt": "2026-12-18",
+      "publicAnswerCount": 10,
+      "translatedAnswerCount": 10,
+      "translationStatus": "translated",
+      "archiveJson": "archives/Yuuuuuuuu.json",
+      "archiveMarkdown": "archives/Yuuuuuuuu.md"
     }
   ]
 }
